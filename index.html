@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Three Pillars of Impact | Future Fit Learning Solutions</title>
+<meta name="claude:search" content="Interactive Three Pillars of Impact section for Future Fit Learning Solutions. Visitors hover or tap three wide cards (Learner Compass, Teacher Catalyst, School Nexus) and open a full-screen cinematic modal with a video-ready placeholder. Bright, premium education landing section; similar to a product showcase.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f7f8fb;--ink:#14213d;--mute:#56627a;--card:#fff;--blue:#1f5fbf;--gold:#e0a100;--teal:#0e9384;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--ink:#f1f4fb;--mute:#a9b3c9;--card:#172036}}
+:root[data-theme="dark"]{--bg:#0e1424;--ink:#f1f4fb;--mute:#a9b3c9;--card:#172036}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:hidden}
+section{max-width:1440px;margin:0 auto;padding:72px 24px}
+.intro{text-align:center;max-width:720px;margin:0 auto 44px}
+.eyebrow{letter-spacing:.2em;font-size:.78rem;font-weight:700;color:var(--blue)}
+h1{font-size:clamp(2rem,5vw,3.2rem);margin:.4rem 0 .8rem;line-height:1.1}
+.intro p{color:var(--mute);font-size:1.05rem;line-height:1.6;margin:0}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.card{position:relative;height:520px;border-radius:20px;overflow:hidden;background:#111;color:#fff;cursor:pointer;
+box-shadow:0 8px 24px rgba(20,33,61,.15);transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,opacity .7s;outline:0;isolation:isolate}
+.card:hover,.card:focus-visible,.card.active{transform:scale(1.025);box-shadow:0 0 0 2px var(--c),0 18px 44px rgba(20,33,61,.3);z-index:2}
+.card:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.media{position:absolute;inset:0;transition:transform .8s}
+.card:hover .media,.card.active .media{transform:scale(1.07)}
+.media svg,.media video{width:100%;height:100%;object-fit:cover;display:block}
+.float{animation:fl 7s ease-in-out infinite}.float.b{animation-delay:-3s;animation-duration:9s}
+@keyframes fl{50%{transform:translateY(-14px)}}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 25%,rgba(6,12,26,.88) 100%);transition:background .5s}
+.card:hover .shade,.card.active .shade{background:linear-gradient(180deg,rgba(6,12,26,.55) 0%,rgba(6,12,26,.94) 70%)}
+.body{position:absolute;left:0;right:0;bottom:0;padding:24px;display:flex;flex-direction:column;gap:6px}
+.pid{font-size:.72rem;letter-spacing:.16em;font-weight:700;color:var(--c2)}
+.card h2{margin:0;font-size:1.4rem;line-height:1.15;transition:transform .4s}
+.card:hover h2,.card.active h2{transform:translateY(-2px) scale(1.03);transform-origin:left}
+.sub{font-size:.92rem;opacity:.85}
+.head{font-weight:700;font-size:1.05rem;margin-top:4px}
+.more{max-height:0;opacity:0;overflow:hidden;transition:max-height .55s,opacity .45s;font-size:.85rem;line-height:1.5}
+.card:hover .more,.card.active .more,.card:focus-visible .more{max-height:300px;opacity:1}
+.more p{margin:6px 0}.more ul{margin:4px 0;padding-left:18px}
+.more small{display:block;color:var(--c2);font-weight:700;letter-spacing:.08em;margin-top:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:12px 20px;font:700 .8rem/1 inherit;letter-spacing:.06em;cursor:pointer;color:#fff;background:var(--c);transition:transform .25s,box-shadow .25s;margin-top:10px;align-self:flex-start}
+.btn:hover,.btn:focus-visible{transform:translateX(4px);box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.cue{position:absolute;top:16px;right:16px;font-size:.7rem;letter-spacing:.08em;background:rgba(255,255,255,.18);backdrop-filter:blur(4px);padding:6px 12px;border-radius:999px;animation:pulse 2.4s infinite}
+@keyframes pulse{50%{background:rgba(255,255,255,.32)}}
+.cta{text-align:center;padding-top:56px}
+.cta h2{font-size:clamp(1.5rem,3.4vw,2.2rem);margin:0 0 10px}
+.cta p{color:var(--mute);margin:0 0 22px}
+.cta .btn{align-self:auto;background:var(--blue);padding:16px 30px;font-size:.9rem}
+.cta small{display:block;margin-top:14px;color:var(--mute)}
+/* modal */
+.modal{position:fixed;inset:0;z-index:50;display:none;background:radial-gradient(circle at 50% 30%,var(--c3),#050a16 70%);color:#fff;opacity:0;transition:opacity .4s}
+.modal.show{display:flex;flex-direction:column}.modal.open{opacity:1}
+.mtop{display:flex;justify-content:space-between;align-items:center;padding:calc(16px + env(safe-area-inset-top,0px)) 20px 8px}
+.label{font-size:.75rem;letter-spacing:.2em;font-weight:700;color:var(--c2)}
+.x{background:rgba(255,255,255,.14);border:0;color:#fff;width:44px;height:44px;border-radius:50%;font-size:1.3rem;cursor:pointer}
+.stage{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:8px 20px;text-align:center}
+.screen{position:relative;width:min(960px,100%);aspect-ratio:16/9;max-height:50vh;border-radius:16px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.6);background:#000}
+.screen svg,.screen video{width:100%;height:100%;object-fit:cover;display:block}
+.msg{position:absolute;inset:auto 0 0;padding:14px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-weight:600}
+.stage h2{margin:0;font-size:clamp(1.3rem,3vw,2rem)}.stage p{margin:0;max-width:640px;opacity:.85;line-height:1.5;font-size:.95rem}
+.ctl{display:flex;align-items:center;gap:12px;width:min(960px,100%);padding:6px 20px 12px}
+.ctl button{background:rgba(255,255,255,.14);border:0;color:#fff;width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:1rem;flex:none}
+.bar{flex:1;height:6px;background:rgba(255,255,255,.2);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--c2)}
+.mfoot{display:flex;justify-content:center;padding:4px 20px calc(20px + env(safe-area-inset-bottom,0px))}
+.mfoot .btn{padding:16px 30px;font-size:.9rem}
+.modal button:focus-visible{outline:3px solid var(--c2);outline-offset:2px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,min(78vw,380px));overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 24px}.grid>*{scroll-snap-align:center}}
+@media(max-width:700px){section{padding:48px 16px}.grid{display:flex;flex-direction:column;overflow:visible;padding:0}.card{height:auto;min-height:440px}.more{max-height:none;opacity:1}.card:not(.active) .more{max-height:0;opacity:0}.body{position:relative;padding-top:200px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+
+/* text animation + blended video + done panel */
+.intro .eyebrow{letter-spacing:.5em;opacity:0;transition:letter-spacing 1.4s,opacity 1s}.intro.in .eyebrow{letter-spacing:.14em;opacity:1}
+.w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.12em}
+.w span{display:inline-block;transform:translateY(115%);transition:transform .9s cubic-bezier(.2,.7,.2,1) calc(var(--i)*150ms + 250ms)}
+.intro.in .w span{transform:none;background:linear-gradient(90deg,var(--ink) 35%,var(--blue) 50%,var(--ink) 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s linear 1.6s infinite}
+@keyframes sheen{to{background-position:-250% 0}}
+.intro p{opacity:0;transform:translateY(12px);transition:opacity 1s 1s,transform 1s 1s}.intro.in p{opacity:1;transform:none}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
+.body>:nth-child(2){--n:1}.body>:nth-child(3){--n:2}.body>:nth-child(4){--n:3}.body>:nth-child(6){--n:4}
+.card.in .body>:is(.pid,h2,.sub,.head,.btn){animation:up .8s backwards calc(var(--n,0)*100ms + 600ms)}
+.shade{background:linear-gradient(180deg,rgba(0,0,0,.05) 25%,color-mix(in srgb,var(--c) 28%,#060c1a) 100%)}
+.label{font-size:clamp(1.1rem,3.4vw,2.1rem);font-weight:800;letter-spacing:.28em;color:#fff;position:relative;padding-bottom:8px}
+.label b{display:inline-block;font-weight:inherit;opacity:0;transform:translateY(.7em) rotateX(80deg);animation:ltr .8s cubic-bezier(.2,.8,.2,1) forwards calc(var(--i)*70ms + 250ms);text-shadow:0 0 22px var(--c2)}
+.label::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:linear-gradient(90deg,var(--c2),transparent);transform:scaleX(0);transform-origin:left;animation:ln 1.2s .6s forwards}
+@keyframes ltr{to{opacity:1;transform:none}}@keyframes ln{to{transform:scaleX(1)}}
+.screen{width:min(1180px,100%);max-height:54vh;border-radius:0;box-shadow:none;background:transparent;-webkit-mask-image:radial-gradient(ellipse 70% 76% at 50% 50%,#000 52%,transparent 100%);mask-image:radial-gradient(ellipse 70% 76% at 50% 50%,#000 52%,transparent 100%);transition:max-height .8s}
+.mfoot{flex-direction:column;align-items:center;gap:10px}
+.panel{width:min(960px,100%);max-height:0;opacity:0;overflow:hidden;text-align:left;transition:max-height .9s,opacity .7s}
+.modal.done .panel{max-height:40vh;opacity:1;overflow:auto}.modal.done .screen{max-height:32vh}.modal.done #mi{display:none}
+.ph{font-size:.72rem;letter-spacing:.18em;font-weight:700;color:var(--c2);margin:8px 0 6px}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px}
+.chip{background:rgba(255,255,255,.09);border:1px solid color-mix(in srgb,var(--c2) 45%,transparent);border-radius:12px;padding:10px 12px;font-size:.88rem;opacity:0;transform:translateY(12px)}
+.modal.done .chip{opacity:1;transform:none;transition:opacity .6s calc(var(--k)*90ms + 400ms),transform .6s calc(var(--k)*90ms + 400ms)}
+.modal.done #enter{animation:pop .7s}@keyframes pop{40%{transform:scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.label b{opacity:1;transform:none}.label::after{transform:none}.w span{transform:none}.intro .eyebrow,.intro p{opacity:1;transform:none}.chip{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<section id="pillars" aria-labelledby="ph">
+  <div class="intro reveal"><div class="eyebrow">THE FUTURE FIT LEARNING SOLUTIONS ECOSYSTEM</div><h1 id="ph">Three Pillars of Impact</h1>
+  <p>An integrated African education intelligence ecosystem combining learner development, teacher empowerment, and institutional support.</p></div>
+  <div class="grid" id="grid"></div>
+  <div class="cta reveal" id="start"><h2>Your Journey to Better Learning Starts Here.</h2>
+  <p>Discover the Future Fit solution that aligns with your goals and unlocks new possibilities.</p>
+  <button class="btn" id="getStarted">GET STARTED NOW →</button><small>Choose your pillar and begin your journey.</small></div>
+</section>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt" hidden>
+  <div class="mtop"><span class="label" id="plabel" aria-hidden="true"></span><button class="x" id="close" aria-label="Close experience">✕</button></div>
+  <div class="stage"><div class="screen" id="screen"></div><h2 id="mt"></h2><p id="mi"></p></div>
+  <div class="ctl"><button id="pp" aria-label="Pause">❚❚</button><div class="bar" role="progressbar" aria-label="Playback progress" aria-valuemin="0" aria-valuemax="100"><i id="prog"></i></div><button id="mute" aria-label="Unmute">🔇</button></div>
+  <div class="mfoot"><div class="panel" id="panel"></div><button class="btn" id="enter"></button></div>
+</div>
+<script>
+/* ---- Central config: edit content / add video paths here only ---- */
+const PILLARS=[
+{id:"learner",num:"01",label:"LEARNER DEVELOPMENT",title:"Future Fit Learning Solutions Learner Compass™",short:"Learner Compass",sub:"The Intelligent Learner Guidance System",
+ head:"Discover Yourself. Navigate Your Future.",
+ desc:"Every learner is different. Learner Compass helps learners discover their strengths, understand their interests, explore their abilities and make informed decisions about their educational and career journeys.",
+ features:["Discover strengths and interests","Explore CBC pathways and subject combinations","Discover compatible senior schools","Plan future careers with confidence"],
+ extraTitle:"AGE BANDS",extra:["Early Years (6–11): self-awareness, strengths, confidence","Exploration (12–15): pathways, subjects, senior schools","Transitory Years (16–18): careers, university/TVET, employability"],
+ btn:"EXPLORE LEARNER COMPASS →",c:"#12874f",c2:"#86e3b0",c3:"#0a4a2a",previewVideo:"media/learner-preview.mp4",fullVideo:"media/learner-full.mp4",g:["#27b36a","#0b4a2b"]},
+{id:"teacher",num:"02",label:"TEACHER EMPOWERMENT",title:"Future Fit Learning Solutions Teacher Catalyst™",short:"Teacher Catalyst",sub:"The Professional Growth & Competency System",
+ head:"Empowering Educators. Transforming Learning.",
+ desc:"Great education starts with empowered educators. Teacher Catalyst helps schools understand teacher competencies, identify strengths and growth opportunities, and support continuous professional development.",
+ features:["Competency-based teacher assessments","Instructional improvement and digital competence","Leadership growth and inclusion support","Evidence-based professional development"],
+ extraTitle:"FRAMEWORK ALIGNMENT",extra:["TSC Standards","UNESCO Competency Frameworks","CBC/CBE Requirements","International Best Practices"],
+ btn:"EXPLORE TEACHER CATALYST →",c:"#1f5fbf",c2:"#8cc0ff",c3:"#12306b",previewVideo:"media/teacher-preview.mp4",fullVideo:"media/teacher-full.mp4",g:["#2b7be4","#0f2f6e"]},
+{id:"nexus",num:"03",label:"INSTITUTIONAL SUPPORT",title:"Future Fit Learning Solutions School Nexus™",short:"School Nexus",sub:"The Institutional Support & Compliance System",
+ head:"Strengthening Schools for Future Fit Learning.",
+ desc:"Strong institutions need strong systems. School Nexus supports educational institutions through compliance guidance, documentation, learner analytics, pathway insights and evidence-based institutional planning.",
+ features:["School registration and compliance support","Institutional documentation tools","Learner analytics and pathway insights","Teacher deployment and leadership support"],
+ extraTitle:"FOCUS AREAS",extra:["MOE Registration & Compliance Documentation","Whole-school support","Evidence-based planning"],
+ btn:"EXPLORE SCHOOL NEXUS →",c:"#b98300",c2:"#ffd66b",c3:"#5b4200",previewVideo:"media/nexus-preview.mp4",fullVideo:"media/nexus-full.mp4",g:["#f2b705","#7a5400"]}
+];
+/* Placeholder navigation: replace with the real onboarding/registration destination */
+const navigateToOnboarding=(pillarId)=>{console.info("TODO: onboarding destination for",pillarId||"general");document.getElementById("pillars").scrollIntoView({behavior:"smooth"});};
+
+const $=s=>document.querySelector(s);
+const motifs={
+ learner:'<circle cx="400" cy="190" r="86" fill="none" stroke="#fff" stroke-width="5" opacity=".8"/><path d="M400 120l22 70-22 70-22-70z" fill="#fff" opacity=".9"/><circle cx="400" cy="190" r="8" fill="#ffd66b"/><circle cx="250" cy="120" r="22" fill="#ffd66b" opacity=".8" class="float"/><circle cx="560" cy="250" r="30" fill="#bff0d3" opacity=".8" class="float b"/>',
+ teacher:'<rect x="260" y="110" width="280" height="150" rx="10" fill="#fff" opacity=".9"/><path d="M290 150h140M290 180h200M290 210h110" stroke="#1f5fbf" stroke-width="8" stroke-linecap="round"/><circle cx="560" cy="150" r="30" fill="#fff" opacity=".85" class="float"/><path d="M520 300q40-60 80 0z" fill="#fff" opacity=".85"/><circle cx="240" cy="290" r="18" fill="#ffd66b" opacity=".8" class="float b"/>',
+ nexus:'<rect x="300" y="150" width="200" height="130" fill="#fff" opacity=".9"/><path d="M280 150l120-60 120 60z" fill="#fff"/><rect x="380" y="210" width="40" height="70" fill="#b98300"/><g fill="#b98300"><rect x="320" y="175" width="30" height="24"/><rect x="450" y="175" width="30" height="24"/></g><path d="M560 120l30 30 40-50" stroke="#ffd66b" stroke-width="7" fill="none" class="float"/><circle cx="230" cy="130" r="22" fill="#fff" opacity=".7" class="float b"/>'};
+const art=p=>`<svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${p.short} illustration placeholder"><defs><linearGradient id="g${p.id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${p.g[0]}"/><stop offset="1" stop-color="${p.g[1]}"/></linearGradient></defs><rect width="800" height="400" fill="url(#g${p.id})"/><circle cx="120" cy="80" r="140" fill="#fff" opacity=".08" class="float"/><circle cx="720" cy="340" r="180" fill="#fff" opacity=".08" class="float b"/>${motifs[p.id]}</svg>`;
+/* Media slot: shows video if supplied, otherwise the illustration. Never requires files. */
+const mediaSlot=(p,key,opts)=>p[key]?`<video src="${p[key]}" ${opts} preload="none" playsinline></video>`:art(p);
+
+const grid=$("#grid");
+grid.innerHTML=PILLARS.map(p=>`<article class="card reveal" tabindex="0" role="button" aria-label="${p.title}: open full experience" data-id="${p.id}" style="--c:${p.c};--c2:${p.c2}">
+<div class="media">${mediaSlot(p,"previewVideo","muted loop")}</div><div class="shade"></div><span class="cue">TAP / HOVER TO EXPLORE</span>
+<div class="body"><div class="pid">${p.num} — ${p.label}</div><h2>${p.title}</h2><div class="sub">${p.sub}</div><div class="head">${p.head}</div>
+<div class="more"><p>${p.desc}</p><ul>${p.features.map(f=>`<li>${f}</li>`).join("")}</ul><small>${p.extraTitle}</small><ul>${p.extra.map(f=>`<li>${f}</li>`).join("")}</ul></div>
+<button class="btn" data-open="${p.id}">${p.btn}</button></div></article>`).join("");
+
+/* reveal + stagger */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=[...document.querySelectorAll(".reveal")].indexOf(e.target);e.target.style.transitionDelay=(e.target.classList.contains("card")?(i-1)*120:0)+"ms";e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+/* card interactions */
+const touch=matchMedia("(hover:none)");
+grid.addEventListener("click",e=>{
+ const card=e.target.closest(".card");if(!card)return;
+ const btn=e.target.closest("[data-open]");
+ if(btn){e.stopPropagation();openModal(btn.dataset.open,btn);return}
+ if(touch.matches&&!card.classList.contains("active")){document.querySelectorAll(".card.active").forEach(c=>{c.classList.remove("active");pv(c,0)});card.classList.add("active");pv(card,1);return}
+ openModal(card.dataset.id,card)});
+grid.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("card")){e.preventDefault();openModal(e.target.dataset.id,e.target)}});
+
+/* hover/focus/tap preview playback (only plays if a previewVideo exists) */
+function pv(c,on){const v=c.querySelector("video");if(!v)return;if(on){v.play().catch(()=>{})}else{v.pause();v.currentTime=0}}
+document.querySelectorAll(".card").forEach(c=>{["mouseenter","focus"].forEach(t=>c.addEventListener(t,()=>{if(!touch.matches)pv(c,1)}));["mouseleave","blur"].forEach(t=>c.addEventListener(t,()=>{if(!touch.matches)pv(c,0)}))});
+/* modal */
+const modal=$("#modal"),prog=$("#prog");let timer,pct=0,playing=true,muted=true,last,scrollY0,vid;
+const DUR=8; // placeholder duration (s); replaced by real video timing when fullVideo is set
+function openModal(id,from){
+ const p=PILLARS.find(x=>x.id===id);last=from;scrollY0=window.scrollY;modal.classList.remove("done");
+ modal.style.cssText=`--c:${p.c};--c2:${p.c2};--c3:${p.c3}`;
+ $("#screen").innerHTML=mediaSlot(p,"fullVideo","muted playsinline")+(p.fullVideo?"":`<div class="msg">Your journey into ${p.short} begins here.</div>`);
+ vid=$("#screen video");$("#mt").textContent=p.title;$("#mi").textContent=p.head+" "+p.desc;
+ $("#plabel").innerHTML=[...p.short.toUpperCase()].map((ch,i)=>`<b style="--i:${i}">${ch===" "?"&nbsp;":ch}</b>`).join("");
+ let k=0;const chips=a=>`<div class="pg">${a.map(f=>`<div class="chip" style="--k:${k++}">${f}</div>`).join("")}</div>`;
+ $("#panel").innerHTML=`<div class="ph">WHAT ${p.short.toUpperCase()} OFFERS</div>${chips(p.features)}<div class="ph">${p.extraTitle}</div>${chips(p.extra)}`;
+ const en=$("#enter");en.textContent=`DISCOVER ${p.short.toUpperCase()} →`;en.style.background=p.c;en.onclick=()=>{closeModal();navigateToOnboarding(p.id)};
+ modal.hidden=false;modal.classList.add("show");document.body.style.overflow="hidden";
+ requestAnimationFrame(()=>modal.classList.add("open"));
+ pct=0;playing=true;muted=true;setUI();if(vid){vid.play().catch(()=>{});vid.ontimeupdate=()=>{pct=vid.currentTime/(vid.duration||1)*100;draw()};vid.onended=()=>{playing=false;setUI();modal.classList.add("done")}}else tick();
+ $("#close").focus()}
+function closeModal(){
+ clearInterval(timer);modal.classList.remove("open");
+ setTimeout(()=>{modal.classList.remove("show");modal.hidden=true;$("#screen").innerHTML=""},350);
+ document.body.style.overflow="";window.scrollTo(0,scrollY0);if(last)last.focus({preventScroll:true})}
+function draw(){prog.style.width=pct+"%";modal.querySelector(".bar").setAttribute("aria-valuenow",Math.round(pct))}
+function tick(){clearInterval(timer);if(!playing)return;timer=setInterval(()=>{pct=(pct+100/(DUR*20))%100;draw()},50)}
+function setUI(){$("#pp").textContent=playing?"❚❚":"▶";$("#pp").setAttribute("aria-label",playing?"Pause":"Play");$("#mute").textContent=muted?"🔇":"🔊";$("#mute").setAttribute("aria-label",muted?"Unmute":"Mute");draw()}
+$("#pp").onclick=()=>{playing=!playing;if(playing)modal.classList.remove("done");if(vid)playing?vid.play():vid.pause();else tick();if(!playing)clearInterval(timer);setUI()};
+$("#mute").onclick=()=>{muted=!muted;if(vid)vid.muted=muted;setUI()};
+$("#close").onclick=closeModal;
+modal.addEventListener("click",e=>{if(e.target===modal||e.target.classList.contains("stage"))closeModal()});
+document.addEventListener("keydown",e=>{
+ if(modal.hidden)return;
+ if(e.key==="Escape"){closeModal();return}
+ if(e.key==="Tab"){const f=[...modal.querySelectorAll("button")].filter(b=>b.offsetParent);const a=f[0],z=f[f.length-1];
+  if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+{const h=$("#ph");h.innerHTML=h.textContent.split(" ").map((w,i)=>`<span class="w" style="--i:${i}"><span>${w}</span></span>`).join(" ")}
+$("#getStarted").onclick=()=>navigateToOnboarding();
+</script>
+</body>
+</html>
